@@ -1,7 +1,4 @@
-# Introduction
-We have developed three tools to help different stakeholders(app store, developer, user) mitigate the accessibility service vulnerability. In the following, we are going to present our results:
-
-## AcDetect
+# AcDetect
 We selected top 50 apps of Finance and Social categories having a log-in page. . We applied AcDetect on those apps. Plus we did a manual check on their log-in page. The results are as follows:
 
 ## Finance Category
