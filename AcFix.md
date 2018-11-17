@@ -3,7 +3,8 @@ We request a merge of the changes made by AcFix to 40 open source repositories. 
 
 ## Accepted Merge Request
 
-|#| App        | AcDetect           | Manual  |
+|#| Repository        | AcDetect           | Manual  |
 |-| ------------- |:-------------:| -----:|
-|1| at.paysafecard.android      | Y | Y |
-|2| com.paypal.android.p2pmobile      | Y | Y |
+|1| mask-edittext      | Y | Y |
+|2| Puff-Android   | Y | Y |
+|3| upm-android   | Y | Y |
