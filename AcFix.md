@@ -1,5 +1,5 @@
 # AcFix
-We request a merge of the changes made by AcFix to 40 open source repositories. 28 projects accepted the merge as following :
+We requested merges of the changes made by AcFix to 40 open source repositories. 28 projects accepted the merges and 2 projects questioned the requests as following :
 
 ## Accepted Merge Request
 
