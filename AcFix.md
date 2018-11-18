@@ -8,36 +8,36 @@ We request a merge of the changes made by AcFix to 40 open source repositories. 
 |1| mask-edittext      |
 |2| Puff-Android   |
 |3| upm-android   | 
-|4| upm-android   | 
-|5| upm-android   | 
-|6| upm-android   | 
-|7| upm-android   | Y | Y |
-|8| upm-android   | Y | Y |
-|9| upm-android   | Y | Y |
-|10| upm-android   | Y | Y |
-|11| upm-android   | Y | Y |
-|12| upm-android   | Y | Y |
-|13| upm-android   | Y | Y |
-|14| upm-android   | Y | Y |
-|15| upm-android   | Y | Y |
-|16| upm-android   | Y | Y |
-|17| upm-android   | Y | Y |
-|18| upm-android   | Y | Y |
-|19| upm-android   | Y | Y |
-|20| upm-android   | Y | Y |
-|21| upm-android   | Y | Y |
-|22| upm-android   | Y | Y |
-|23| upm-android   | Y | Y |
-|24| upm-android   | Y | Y |
-|25| upm-android   | Y | Y |
-|26| upm-android   | Y | Y |
-|27| upm-android   | Y | Y |
-|28| upm-android   | Y | Y |
+|4| Android-Password-Store   | 
+|5| myNYIT  | 
+|6| Password-Storage   | 
+|7| keepassdroid   | 
+|8| AirUnlock-for-Android   | 
+|9| movim_android   | 
+|10| breadwallet-android   |
+|11| keepass2android   |
+|12| walleth   |
+|13| upm-android   |
+|14| upm-android   |
+|15| upm-android   |
+|16| upm-android   |
+|17| upm-android   |
+|18| upm-android   |
+|19| upm-android   |
+|20| upm-android   |
+|21| upm-android   |
+|22| upm-android   |
+|23| upm-android   |
+|24| upm-android   |
+|25| upm-android   |
+|26| upm-android   |
+|27| upm-android   |
+|28| upm-android   |
 
 ## Questioned Merge Request
 
-|#| Repository        | AcDetect           | Manual  |
-|-| ------------- |:-------------:| -----:|
-|1| mask-edittext      | Y | Y |
-|2| Puff-Android   | Y | Y |
+|#| Repository        | 
+|-| ------------- |
+|1| mask-edittext      | 
+|2| Puff-Android   | 
 
